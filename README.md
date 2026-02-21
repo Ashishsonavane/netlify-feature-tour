@@ -5,6 +5,7 @@
 **Access this demo site**: https://feature-tour.netlify.app
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/fad6792e-1c44-44db-bd79-ea74b42b0f89/deploy-status)](https://app.netlify.com/sites/feature-tour/deploys)
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge/github/Ashishsonavane/netlify-feature-tour&style=flat-square)](https://codspeed.io/Ashishsonavane/netlify-feature-tour?utm_source=badge)
 
 ## About this example site
 
